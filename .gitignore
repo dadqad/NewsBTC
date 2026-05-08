@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+config.yaml
+server.err.log
+server.out.log
+*.log
+.claude/
+
+# Generated data directories
+data/message_news/
+data/jin10_news/
+data/sec_news/
+
+# Keep only the latest files in test directories
+data/jin10_news_test/btc_eth_*.jsonl
+data/jin10_news_test/btc_eth_*.csv
+data/sec_news_test/sec_btc_eth_*.jsonl
+data/sec_news_test/sec_btc_eth_*.csv
+
+# Generated dashboard
+dashboard.html

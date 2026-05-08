@@ -1,0 +1,22 @@
+host: 127.0.0.1
+port: 8765
+refresh_seconds: 300
+poll_seconds: 30
+limit_per_source: 25
+max_items: 300
+sleep_seconds: 0.2
+user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+
+snapshot_candidates:
+  - data/message_news/latest.jsonl
+  - data/jin10_news/latest.jsonl
+  - data/jin10_news_test/latest.jsonl
+  - data/sec_news_test/latest.jsonl
+
+sources:
+  sec: false
+  jin10: true
+  x: false
+
+x:
+  bearer_token: ""
